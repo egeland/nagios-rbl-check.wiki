@@ -1,5 +1,4 @@
-# Known Blacklists
-This is an alphabetically-sorted list of all known blacklists included in the `check_rbl.py` plugin:
+Below is an alphabetically-sorted list of all known blacklists included in the `check_rbl.py` plugin. If you know of additional blacklists that should be considered for inclusion, please open an "Enhancement" issue.
 
 * 0spam.fusionzero.com
 * access.redhawk.org
